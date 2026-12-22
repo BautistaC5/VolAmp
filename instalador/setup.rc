@@ -1,0 +1,20 @@
+#include <winver.h>
+#include "../src/version.h"
+1 ICON "../src/app.ico"
+1 24 "setup.manifest"
+1 10 "../VolAmp.exe"
+1 VERSIONINFO
+FILEVERSION VERSION_NUM
+PRODUCTVERSION VERSION_NUM
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo" { BLOCK "0c0a04b0" {
+    VALUE "FileDescription", "Instalador de VolAmp"
+    VALUE "ProductName", "VolAmp"
+    VALUE "FileVersion", VERSION_STR
+    VALUE "ProductVersion", VERSION_STR
+    VALUE "OriginalFilename", "VolAmp-Setup.exe"
+  } }
+  BLOCK "VarFileInfo" { VALUE "Translation", 0x0c0a, 1200 }
+END
